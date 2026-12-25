@@ -1,0 +1,32 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+taskflow
+!taskflow/
+
+# Test & coverage
+*.test
+*.out
+coverage.txt
+
+# Go workspace
+go.work
+
+# Env — secrets kabhi commit mat karo
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
